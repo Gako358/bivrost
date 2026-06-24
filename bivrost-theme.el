@@ -413,6 +413,30 @@
    `(eat-term-italic ((,class (:slant italic))))
    `(eat-term-faint ((,class (:weight light))))
 
+   ;; > ANSI colors
+   ;; The canonical terminal-colour group consumed by compile/grep buffers,
+   ;; eshell and ghostel (whose `ghostel-color-*' faces inherit these).
+   ;; Mirrors the eat palette above so every ANSI consumer matches the theme.
+   ;; Standard ANSI colors
+   `(ansi-color-black          ((,class (:foreground ,bivrost0 :background ,bivrost0))))
+   `(ansi-color-red            ((,class (:foreground ,bivrost12 :background ,bivrost12))))
+   `(ansi-color-green          ((,class (:foreground ,bivrost15 :background ,bivrost15))))
+   `(ansi-color-yellow         ((,class (:foreground ,bivrost14 :background ,bivrost14))))
+   `(ansi-color-blue           ((,class (:foreground ,bivrost9 :background ,bivrost9))))
+   `(ansi-color-magenta        ((,class (:foreground ,bivrost16 :background ,bivrost16))))
+   `(ansi-color-cyan           ((,class (:foreground ,bivrost8 :background ,bivrost8))))
+   `(ansi-color-white          ((,class (:foreground ,bivrost5 :background ,bivrost5))))
+
+   ;; Bright variants
+   `(ansi-color-bright-black   ((,class (:foreground ,bivrost2 :background ,bivrost2))))
+   `(ansi-color-bright-red     ((,class (:foreground ,bivrost13 :background ,bivrost13))))
+   `(ansi-color-bright-green   ((,class (:foreground ,bivrost15 :background ,bivrost15))))
+   `(ansi-color-bright-yellow  ((,class (:foreground ,bivrost14 :background ,bivrost14))))
+   `(ansi-color-bright-blue    ((,class (:foreground ,bivrost10 :background ,bivrost10))))
+   `(ansi-color-bright-magenta ((,class (:foreground ,bivrost16 :background ,bivrost16))))
+   `(ansi-color-bright-cyan    ((,class (:foreground ,bivrost8 :background ,bivrost8))))
+   `(ansi-color-bright-white   ((,class (:foreground ,bivrost7 :background ,bivrost7))))
+
    ;; > Eglot
    `(eglot-diagnostic-tag-deprecated-face ((,class (:strike-through t :foreground ,bivrost13))))
    `(eglot-diagnostic-tag-unnecessary-face ((,class (:foreground ,bivrost4 :slant italic))))
