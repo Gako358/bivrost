@@ -31,40 +31,40 @@
 
 ;;;; Color Constants
 (let ((class '((class color) (min-colors 89)))
-      (bivrost-region-highlight-foreground "#2E3440")
-      (bivrost-region-highlight-background "#88C0D0")
-      (bivrost0 "#1a1a1a")  ; Base dark background color
-      (bivrost1 "#3B4252")  ; Dark bluish color
-      (bivrost2 "#303035")  ; Alternate dark background, subtle contrast from bivrost0
-      (bivrost3 "#434C5E")  ; Lighter blue color, suble contrast from bivrost1
-      (bivrost4 "#4C566A")  ; Grayish blue color, subtle contrast from bivrost3
-      (bivrost5 "#cbcbcb")  ; Base forground, warm white
-      (bivrost6 "#E5E9F0")  ; White bluish color
-      (bivrost7 "#ECEFF4")  ; Grayish white color, subtle contrast from bivrost6
-      (bivrost8 "#8FBCBB")  ; Cyan color
-      (bivrost9 "#719cd6")  ; Blue color
-      (bivrost10 "#81A1C1") ; Light blue color, subtle contrast from bivrost9
-      (bivrost11 "#5E81AC") ; Gray blue color, subtle contrast from bivrost10
-      (bivrost12 "#BF616A") ; Red color
-      (bivrost13 "#D08770") ; Light orange color, subtle contrast from bivrost12
-      (bivrost14 "#EBCB8B") ; Yellow color
-      (bivrost15 "#A3BE8C") ; Green color
-      (bivrost16 "#B48EAD") ; Lime green color, subtle contrast from bivrost15
-      (bivrost-annotation "#D08770")
-      (bivrost-attribute "#8FBCBB")
-      (bivrost-class "#8FBCBB")
-      (bivrost-comment "#616e88")
-      (bivrost-escape "#D08770")
-      (bivrost-method "#88C0D0")
-      (bivrost-keyword "#81A1C1")
-      (bivrost-numeric "#B48EAD")
-      (bivrost-operator "#81A1C1")
-      (bivrost-preprocessor "#5E81AC")
-      (bivrost-punctuation "#D8DEE9")
-      (bivrost-regexp "#EBCB8B")
-      (bivrost-string "#A3BE8C")
-      (bivrost-tag "#81A1C1")
-      (bivrost-variable "#D8DEE9"))
+      (bivrost-region-highlight-foreground "#0d1117")
+      (bivrost-region-highlight-background "#82d2cf")
+      (bivrost0 "#0d1117")  ; Base dark background color
+      (bivrost1 "#21252c")  ; Dark gray, current line
+      (bivrost2 "#161b22")  ; Alternate dark background, subtle contrast from bivrost0
+      (bivrost3 "#2f353c")  ; Lighter gray, subtle contrast from bivrost1
+      (bivrost4 "#6e7681")  ; Muted gray, subtle contrast from bivrost3
+      (bivrost5 "#c9d1d9")  ; Base foreground
+      (bivrost6 "#eef5fc")  ; White bluish color
+      (bivrost7 "#ffffff")  ; White color
+      (bivrost8 "#82d2cf")  ; Cyan color (Radon)
+      (bivrost9 "#7ac1ff")  ; Blue color
+      (bivrost10 "#a3d6ff") ; Light blue color, subtle contrast from bivrost9
+      (bivrost11 "#57a5ff") ; Deep blue color, subtle contrast from bivrost10
+      (bivrost12 "#ff7a70") ; Red color
+      (bivrost13 "#f5b8a5") ; Coral color (Neon)
+      (bivrost14 "#f1e170") ; Yellow color (Argon)
+      (bivrost15 "#b6d162") ; Green color (Xenon)
+      (bivrost16 "#bc9afa") ; Purple color (Krypton)
+      (bivrost-annotation "#f5b8a5")
+      (bivrost-attribute "#82d2cf")
+      (bivrost-class "#82d2cf")
+      (bivrost-comment "#8a939e")
+      (bivrost-escape "#f5b8a5")
+      (bivrost-method "#d2a8ff")
+      (bivrost-keyword "#ff7a70")
+      (bivrost-numeric "#bc9afa")
+      (bivrost-operator "#b1bac4")
+      (bivrost-preprocessor "#57a5ff")
+      (bivrost-punctuation "#b1bac4")
+      (bivrost-regexp "#f1e170")
+      (bivrost-string "#b6d162")
+      (bivrost-tag "#7ac1ff")
+      (bivrost-variable "#7ac1ff"))
 
 ;;;; +------------+
 ;;;; + Core Faces +
@@ -86,8 +86,8 @@
    `(font-lock-doc-face ((,class (:foreground ,bivrost-comment))))
    `(font-lock-escape-face ((,class (:foreground ,bivrost-escape))))
    `(font-lock-function-call-face ((,class (:foreground ,bivrost-method))))
-   `(font-lock-function-name-face ((,class (:foreground ,bivrost9))))
-   `(font-lock-keyword-face ((,class (:foreground ,bivrost10))))
+   `(font-lock-function-name-face ((,class (:foreground ,bivrost-method))))
+   `(font-lock-keyword-face ((,class (:foreground ,bivrost-keyword))))
    `(font-lock-misc-punctuation-face ((,class (:foreground ,bivrost-punctuation))))
    `(font-lock-negation-char-face ((,class (:foreground ,bivrost10))))
    `(font-lock-number-face ((,class (:foreground ,bivrost-numeric))))
